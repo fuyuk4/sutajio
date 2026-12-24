@@ -1,0 +1,310 @@
+/* sutajio • Catppuccin Mocha */
+@font-face {
+  font-family: Inter;
+  src: url("/fonts/InterVariable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --studio-font: Inter, "Segoe UI", system-ui, sans-serif, "Segoe UI Emoji";
+  --crust: #11111b;
+  --mantle: #181825;
+  --base: #1e1e2e;
+  --surface0: #313244;
+  --surface1: #45475a;
+  --surface2: #585b70;
+  --overlay0: #6c7086;
+  --overlay1: #7f849c;
+  --overlay2: #9399b2;
+  --subtext0: #a6adc8;
+  --subtext1: #bac2de;
+  --text: #cdd6f4;
+  --lavender: #b4befe;
+  --mauve: #cba6f7;
+  --pink: #f5c2e7;
+  --red: #f38ba8;
+  --green: #a6e3a1;
+  --blue: #89b4fa;
+}
+
+/* The bundle declares a fresh set of tokens at each theme boundary.
+   The editor, Vue overlays and Angular templates all need the same values. */
+html[data-theme="dark"], body.state-mixeditor, .state-mixeditor [data-theme="dark"] {
+  color-scheme: dark;
+  --ds-color-surface-inactive-screen: var(--base);
+  --ds-color-surface-inactive-screen-2: var(--mantle);
+  --ds-color-surface-inactive-neutral: var(--mantle);
+  --ds-color-surface-inactive-neutral-2: var(--base);
+  --ds-color-surface-inactive-contrast: var(--surface0);
+  --ds-color-surface-inactive-translucent: #cdd6f410;
+  --ds-color-surface-inactive-inverted: var(--text);
+  --ds-color-surface-elevated-neutral: var(--surface0);
+  --ds-color-surface-elevated-contrast: var(--surface1);
+  --ds-color-surface-interactive-primary-rested: var(--mauve);
+  --ds-color-surface-interactive-primary-feedback: var(--lavender);
+  --ds-color-surface-interactive-secondary-rested: var(--surface1);
+  --ds-color-surface-interactive-secondary-feedback: var(--surface2);
+  --ds-color-surface-interactive-tertiary-rested: var(--surface0);
+  --ds-color-surface-interactive-tertiary-feedback: var(--surface1);
+  --ds-color-glyphs-primary: var(--text);
+  --ds-color-glyphs-secondary: var(--subtext0);
+  --ds-color-glyphs-tertiary: var(--overlay2);
+  --ds-color-glyphs-disabled: var(--overlay0);
+  --ds-color-glyphs-inverted: var(--crust);
+  --ds-color-glyphs-inverted-secondary: var(--surface0);
+  --ds-color-glyphs-inverted-tertiary: var(--surface1);
+  --ds-color-glyphs-inverted-disabled: var(--overlay0);
+  --ds-color-glyphs-link: var(--blue);
+  --ds-color-glyphs-error: var(--red);
+  --ds-indicator-dot-blue-color: var(--blue);
+  --ds-color-border-neutral: #585b7073;
+  --ds-color-border-neutral-solid: var(--surface1);
+  --ds-color-border-intense: #9399b273;
+  --ds-color-border-intense-solid: var(--surface2);
+  --ds-color-border-inverted: var(--crust);
+  --ds-color-border-contrast: var(--text);
+  --ds-color-overlay-surface-modal: var(--base);
+  --ds-color-overlay-surface-inverted: var(--text);
+  --ds-color-overlay-dimmer-default: #11111ba6;
+  --ds-color-overlay-dimmer-soft: #11111b66;
+  --ds-focus-ring: 2px solid var(--lavender);
+  --ds-button-primary-background-color: var(--mauve);
+  --ds-button-primary-hover-background-color: var(--lavender);
+  --ds-button-primary-text-color: var(--crust);
+  --ds-button-secondary-background-color: var(--surface1);
+  --ds-button-secondary-hover-background-color: var(--surface2);
+  --ds-button-tertiary-background-color: var(--surface0);
+  --ds-button-tertiary-hover-background-color: var(--surface1);
+  --ds-modal-background-color: var(--base);
+  --ds-modal-border-color: var(--surface1);
+  --dropdown-menu-background-color: var(--mantle);
+  --dropdown-menu-hover-background-color: var(--surface0);
+  --ds-dropdown-menu-background-color: var(--mantle);
+  --ds-dropdown-menu-item-feedback-background-color: var(--surface0);
+  --segmented-control-background-color: var(--surface0);
+  --segmented-control-contrast-false-selected-item-background-color: var(--surface1);
+  --segmented-control-contrast-false-selected-item-color: var(--lavender);
+  --segmented-control-contrast-true-selected-item-background-color: var(--lavender);
+  --tooltip-background-color: var(--text);
+  --tooltip-text-color: var(--crust);
+
+  /* The track header, clip, piano roll and color menu use different tints. */
+  --ds-color-tint-red-base: #f38ba8;
+  --ds-color-tint-red-feedback: color-mix(in srgb, #f38ba8 84%, var(--mantle));
+  --ds-color-tint-red-text: #f38ba8;
+  --ds-color-tint-red-20: #f38ba833;
+  --ds-color-tint-red-50: #f38ba852;
+  --ds-color-tint-orange-base: #fab387;
+  --ds-color-tint-orange-feedback: color-mix(in srgb, #fab387 84%, var(--mantle));
+  --ds-color-tint-orange-text: #fab387;
+  --ds-color-tint-orange-20: #fab38733;
+  --ds-color-tint-orange-50: #fab38752;
+  --ds-color-tint-yellow-base: #f9e2af;
+  --ds-color-tint-yellow-feedback: color-mix(in srgb, #f9e2af 84%, var(--mantle));
+  --ds-color-tint-yellow-text: #f9e2af;
+  --ds-color-tint-yellow-20: #f9e2af33;
+  --ds-color-tint-yellow-50: #f9e2af52;
+  --ds-color-tint-green-base: #a6e3a1;
+  --ds-color-tint-green-feedback: color-mix(in srgb, #a6e3a1 84%, var(--mantle));
+  --ds-color-tint-green-text: #a6e3a1;
+  --ds-color-tint-green-20: #a6e3a133;
+  --ds-color-tint-green-50: #a6e3a152;
+  --ds-color-tint-cyan-base: #89dceb;
+  --ds-color-tint-cyan-feedback: color-mix(in srgb, #89dceb 84%, var(--mantle));
+  --ds-color-tint-cyan-text: #89dceb;
+  --ds-color-tint-cyan-20: #89dceb33;
+  --ds-color-tint-cyan-50: #89dceb52;
+  --ds-color-tint-blue-base: #89b4fa;
+  --ds-color-tint-blue-feedback: color-mix(in srgb, #89b4fa 84%, var(--mantle));
+  --ds-color-tint-blue-text: #89b4fa;
+  --ds-color-tint-blue-20: #89b4fa33;
+  --ds-color-tint-blue-50: #89b4fa52;
+  --ds-color-tint-purple-base: #cba6f7;
+  --ds-color-tint-purple-feedback: color-mix(in srgb, #cba6f7 84%, var(--mantle));
+  --ds-color-tint-purple-text: #cba6f7;
+  --ds-color-tint-purple-20: #cba6f733;
+  --ds-color-tint-purple-50: #cba6f752;
+  --ds-color-tint-pink-base: #f5c2e7;
+  --ds-color-tint-pink-feedback: color-mix(in srgb, #f5c2e7 84%, var(--mantle));
+  --ds-color-tint-pink-text: #f5c2e7;
+  --ds-color-tint-pink-20: #f5c2e733;
+  --ds-color-tint-pink-50: #f5c2e752;
+}
+
+body.state-mixeditor {
+  --mix-editor-background-color: var(--base);
+  --mix-editor-body-background-color: var(--base);
+  --mix-editor-text-color: var(--text);
+  --mix-editor-border-color: var(--surface1);
+  --mix-editor-header-background-color: var(--mantle);
+  --mix-editor-footer-background-color: var(--mantle);
+  --mix-editor-track-background-color: var(--base);
+  --mix-editor-track-border-color: var(--surface0);
+  --mix-editor-track-header-background-color: var(--mantle);
+  --mix-editor-track-header-border-color: var(--surface0);
+  --mix-editor-track-header-selected-background-color: var(--surface0);
+  --mix-editor-track-headers-container-border-color: var(--surface1);
+  --mix-editor-track-header-dropping-background-color: var(--surface1);
+  --mix-editor-sidetab-bg-color: var(--mantle);
+  --mix-editor-sidetab-border-color: var(--surface1);
+  --mix-editor-region-vertical-guide: var(--pink);
+  --mix-editor-area-selection-background-color: #cba6f721;
+  --mix-editor-area-selection-box-shadow: #cba6f780;
+  --mix-editor-scrollbar-color: var(--surface2);
+  --mix-editor-scrollbar-active-color: var(--overlay1);
+  --mix-editor-scrollbar-container-color: var(--mantle);
+  --audio-input-background-color: var(--mantle);
+  --midi-editor-background-color: var(--base);
+  --midi-editor-drum-pattern-white-fill: var(--surface0);
+  --midi-editor-octave-pattern-black-fill: var(--mantle);
+  --pedal-background-color: var(--base);
+  --pedal-background-color-inactive: var(--mantle);
+  --new-intensity-knob-cursor-color: var(--lavender);
+  --new-intensity-knob-shape-color: var(--surface0);
+  --new-knob-name-color: var(--text);
+  --knob-shape-background-color: var(--text);
+  --knob-shape-line-color: var(--crust);
+  --new-slider-background-color: var(--surface1);
+  --new-slider-cursor-shape-background-color: var(--text);
+  --flyout-menu-background-color: var(--mantle);
+  --flyout-menu-border-color: var(--surface1);
+  --accent-color: var(--mauve);
+  --graduation-fill: #9399b22e;
+  overflow: hidden;
+}
+
+html[data-theme="dark"], body.state-mixeditor {
+  height: 100%;
+  margin: 0;
+  background-color: var(--base);
+  color: var(--text);
+  font-family: var(--studio-font);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  accent-color: var(--mauve);
+  scrollbar-color: var(--surface2) var(--mantle);
+}
+body > main, main > .mix-editor { height: 100dvh; min-width: 768px }
+body.state-mixeditor :is(input, button, select, option, textarea, [contenteditable], kbd, code, pre, dialog, .screen-record-bar-host),
+body.state-mixeditor :is(input, textarea)::placeholder {
+  font-family: var(--studio-font);
+}
+::selection { color: var(--crust); background: var(--lavender) }
+::placeholder { color: var(--overlay2); opacity: 1 }
+.mix-editor-toolbar, .studio-ruler-graduation-container, .mix-editor-slider-pro-input,
+.mix-editor-track-header, .mix-editor-flyout, input[type=number], .pedal {
+  font-variant-numeric: tabular-nums;
+}
+.mix-editor-header, .mix-editor-footer, .mix-editor-headers { background: var(--mantle) }
+.mix-editor-header-project-name-input[type=text] { font-weight: 600; letter-spacing: -.02em }
+.mix-editor-track-header-name input { font-size: 13px; font-weight: 550; letter-spacing: -.01em }
+.mix-editor-toolbar-time-display-button { font-weight: 550; letter-spacing: .01em }
+.mix-editor-toolbar button, .mix-editor-toolbar input { font-weight: 500 }
+#studio-toolbar-bpm {cursor:ns-resize}
+#studio-toolbar-bpm .mix-editor-toolbar-beats { align-items:center; gap:2px }
+#studio-toolbar-bpm input {
+  box-sizing:content-box; width:3ch; min-width:3ch; padding:0 4px; margin:0;
+  height:24px; line-height:24px; font-size:14px; font-weight:600;
+  color:var(--text); font-variant-numeric:tabular-nums; letter-spacing:0;
+  border:0; border-radius:5px; background:transparent; text-align:center;
+}
+#studio-toolbar-bpm input:focus { background:var(--mantle); outline:1px solid var(--mauve) }
+#studio-toolbar-bpm input::selection {background:var(--lavender);color:var(--crust)}
+#studio-toolbar-bpm .unit {font-size:11px;line-height:16px;font-weight:550;letter-spacing:.025em;color:var(--subtext0)}
+.mix-editor-toolbar-right { justify-content: flex-end }
+@media (max-width: 860px) {
+  /* Record Video also lives in the Project menu. */
+  .mix-editor-toolbar-right .studio-screen-record-button { display: none }
+}
+@media (max-width: 810px) {
+  .mix-editor-toolbar-time-display-button { width: 94px }
+}
+.mix-editor-header .mix-editor-toolbar-volume { margin-left: auto }
+.sutajio-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font: 760 23px/1 var(--studio-font);
+  letter-spacing: -.055em;
+  user-select: none;
+}
+.mix-editor-menu-opener { cursor: pointer }
+.mix-editor-menu-opener:hover .sutajio-brand { color: var(--mauve) }
+@media (max-width: 800px) {
+  .sutajio-brand { font-size: 20px; gap: 6px }
+  .sutajio-brand img { width: 22px; height: 22px }
+}
+.mix-editor-header .ds-button-color-primary { background: var(--mauve); color: var(--crust) }
+.mix-editor-header .ds-button-color-primary:hover { background: var(--lavender) }
+.mix-editor-playhead:after { background-color: var(--pink) }
+.mix-editor-playhead svg { fill: var(--pink) }
+.mix-editor-slider-pro-input { color: var(--text) }
+.mix-editor-flyout, .dropdown-menu, .ds-modal { box-shadow: 0 10px 36px #11111b66 }
+.mix-editor-flyout-header-title, .ds-modal-title { font-weight: 600; letter-spacing: -.025em }
+.mix-editor-add-track-list-button .add-track-icon { color: var(--crust) }
+.mix-editor-flyout, .ds-modal, .dropdown-menu { scrollbar-width: thin }
+.mix-editor-flyout *, .ds-modal *, .dropdown-menu * { scrollbar-width: thin }
+.mix-editor-region { --mix-editor-region-selected-box-shadow: inset 0 0 0 1.5px var(--accent-color) }
+.mix-editor-region-name.mix-editor-region-name input { font-weight: 550; font-size: 11px }
+.mix-editor-ruler, .mix-editor-headers-actionbar { background-color: var(--mantle) }
+
+/* Keep the pressed-key tint and note mapping supplied by Studio. */
+.virtual-piano, .midi-editor-keys {
+  --ds-color-surface-interactive-permanent-white-rested: var(--text);
+  --ds-color-surface-interactive-permanent-black-rested: var(--base);
+  --ds-color-glyphs-permanent-tertiary-onlight: var(--surface1);
+  --ds-color-glyphs-permanent-disabled-onlight: var(--surface2);
+}
+.virtual-piano-white { box-shadow: inset 0 -5px #7f849c59 }
+.virtual-piano-black { box-shadow: inset 0 -6px var(--crust) }
+.virtual-piano-black :is(.virtual-piano-musical-note,.virtual-piano-shortcut) { color: var(--text) }
+.virtual-piano-white.active :is(.virtual-piano-musical-note,.virtual-piano-shortcut),
+.virtual-piano-black.active :is(.virtual-piano-musical-note,.virtual-piano-shortcut) { color: var(--crust); border-color: var(--surface1) }
+.virtual-piano-shortcut { font-size: 13px; font-weight: 550 }
+
+/* Let the controls keep their full names when the panel is narrow. */
+.virtual-instrument-panel-header { container-type: inline-size; overflow-x: auto; scrollbar-width: thin }
+@container (max-width: 900px) {
+  .virtual-instrument-panel-header > .instrument-col-gap-8 > span:first-child {
+    position: absolute;
+    clip-path: inset(50%);
+    pointer-events: none;
+  }
+}
+
+.midi-editor-keys { color: var(--crust); font-variant-numeric: tabular-nums }
+.midi-editor-piano-roll-rows .black { background-color: var(--mantle) }
+.midi-editor-piano-roll-rows .white { background-color: color-mix(in srgb, var(--base), var(--surface0) 60%) }
+.midi-editor-piano-roll-rows .is-root { background-color: var(--surface1) }
+
+#saved { white-space: nowrap; color: var(--green); font-size: 12px; font-weight: 500 }
+#status {
+  background: var(--surface0);
+  color: var(--text);
+  position: fixed;
+  z-index: 200000;
+  bottom: 64px;
+  left: 50%;
+  transform: translateX(-50%);
+  border: 1px solid var(--surface2);
+  border-radius: 10px;
+  padding: 12px 20px;
+  pointer-events: none;
+}
+#status.warning { color: var(--red) }
+
+/* Offline-only layout */
+.mix-editor-add-track-discover-features-container,
+.ds-modal:has(.mix-editor-add-track-discover-features-container) > header,
+[ng-click="toggleTab('Loops')"], [ng-click="toggleTab('Collab')"] { display:none!important }
+
+#mix-editor-footer-loops {display:none!important}
+.add-track-modal-footer > button:not(:first-child), #mix-editor-footer-beats { display:none!important }
+.ds-tooltip-container:has(> :is(.studio-musical-typing-discovery-tooltip, .studio-latency-discovery-tooltip)) { display:none!important }
+
+/* Cloud and generative controls have no local service. */
+.audio-input-ai-generate-panel-button,
+[aria-describedby="effect-preset-selector-ai-generate-preset-description"] {display:none!important}

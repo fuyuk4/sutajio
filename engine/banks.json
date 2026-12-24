@@ -1,0 +1,2052 @@
+{
+ "62-p-bass-v3-v4": [
+  "'62 P-Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "12-string-guitar-v2-v4": [
+  "12 String Guitar",
+  "Acoustic Guitar",
+  "MIDISampleSynth"
+ ],
+ "606-kit-v3-v4": [
+  "606",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "8-bit-chiptune-kit-v3-v4": [
+  "8 Bit Chiptune",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "808-kit": [
+  "808",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "808-bass-v2-v4": [
+  "808 Bass",
+  "808s",
+  "VASynth"
+ ],
+ "808-kick-v2-v4": [
+  "808 Kick",
+  "808s",
+  "VASynth"
+ ],
+ "808-saturated-bass-v2-v4": [
+  "808 Saturated Bass",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "80s-square-lead-v4": [
+  "80s Square Lead",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "909-kit-v4": [
+  "909",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "abstract-hip-hop-kit-v2-v4": [
+  "Abstract Hip Hop",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "accordion-v3-v4": [
+  "Accordion",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "acid-bass-v2-v4": [
+  "Acid Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "acoustic-bass-legato-v2-v4": [
+  "Acoustic Bass Legato",
+  "Acoustic Bass",
+  "MIDISampleSynth"
+ ],
+ "acoustic-bass-staccato-v3-v4": [
+  "Acoustic Bass Staccato",
+  "Acoustic Bass",
+  "MIDISampleSynth"
+ ],
+ "sparkling-acoustic-v2-v4": [
+  "Acoustic Guitar",
+  "Acoustic Guitar",
+  "MIDISampleSynth"
+ ],
+ "afro-cuban-percussion": [
+  "Afro Cuban Percussion",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "ahh-synth-v3-v4": [
+  "Ahh Synth",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "airy-keys-v4": [
+  "Airy Keys",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "alto-saxophone-v2-v4": [
+  "Alto Saxophone",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "ambient-lead-v2-v4": [
+  "Ambient Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "analog-desk-v2-v4": [
+  "Analog Desk",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "arcade-lead-v2-v4": [
+  "Arcade Lead",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "atlanta-hip-hop-kit-v3-v4": [
+  "Atlanta Hip Hop",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "atlantispad-v2-v4": [
+  "Atlantis Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "atmosphere-pad-v2-v4": [
+  "Atmosphere Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "attack-bass-v2-v4": [
+  "Attack Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "axe-lead-guitar-v4": [
+  "Axe Lead Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "b3-hammond-v4": [
+  "B3 Hamm",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "bagpipe-v2-v4": [
+  "Bagpipe",
+  "Wind Instrument",
+  "FMSynth"
+ ],
+ "ballad-kit-v4": [
+  "Ballad",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "banjo-v3-v4": [
+  "Banjo",
+  "Acoustic Guitar",
+  "MIDISampleSynth"
+ ],
+ "bass-lead-v2-v4": [
+  "Bass Lead",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "basses-long-bows-v2-v4": [
+  "Basses Long Bows",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "basses-pizzicato-v2-v4": [
+  "Basses Pizzicato",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "basses-short-bows-v2-v4": [
+  "Basses Short Bows",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "basses-tremolo-v2-v4": [
+  "Basses Tremolo",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "bassoon-v3-v4": [
+  "Bassoon",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "bedroom-kit-v4": [
+  "Bedroom",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "beginning-lead-v2-v4": [
+  "Beginning Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "bells-v2-v4": [
+  "Bells",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "berlin-lead-v2-v4": [
+  "Berlin Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "big-synth-lead-v4": [
+  "Big Synth Lead",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "blip-perc-v4": [
+  "Blip Perc",
+  "Percussion",
+  "VASynth"
+ ],
+ "blown-bottle-v2-v4": [
+  "Blown Bottle",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "blues-kit": [
+  "Blues",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "bodyrocking-bass-v4": [
+  "Bodyrocking Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "boog-bass-v4": [
+  "Boog Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "boom-bap-kit-v4": [
+  "Boom Bap",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "boom-bap-kit-2-v2-v4": [
+  "Boom Bap Classic",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "boom-bap-urban-kit-v4": [
+  "Boom Bap Urban",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "borealis-pad-v2-v4": [
+  "Borealis Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "bossanova-kit-v4": [
+  "Bossa Nova",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "bouzouki-hard-v2-v4": [
+  "Bouzouki Hard",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "bouzouki-soft-v3-v4": [
+  "Bouzouki Soft",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "breakcore-kit-v4": [
+  "Breakcore",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "bright-piano-v2-v4": [
+  "Bright Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "brooklyn-kit-v4": [
+  "Brooklyn",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "brush-kit": [
+  "Brush",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "car-stereo-v3-v4": [
+  "Car Stereo",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "cello-section-v2-v4": [
+  "Cello Section",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "cellos-pizzicato-v2-v4": [
+  "Cellos Pizzicato",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "cellos-short-bows-v2-v4": [
+  "Cellos Short Bows",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "cellos-tremolo-v2-v4": [
+  "Cellos Tremolo",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "cheeky-boom-v4": [
+  "Cheeky Boom",
+  "808s",
+  "VASynth"
+ ],
+ "chill-wave-kit-v4": [
+  "Chill Wave",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "chill-wave-synth-v4": [
+  "Chill Wave Synth",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "chip-hat-v2-v4": [
+  "Chip Hat",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "chip-organ-v2-v4": [
+  "Chip Organ",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "house-chords-v4": [
+  "Chiptune Chords",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "choir-male-ahh-v3-v4": [
+  "Choir Male Ahh",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "choir-synth-v2-v4": [
+  "Choir Synth",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "chonky-bass-v2-v4": [
+  "Chonky Bass",
+  "808s",
+  "VASynth"
+ ],
+ "chorus-organ-v4": [
+  "Chorus Organ",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "church-organ-v3-v4": [
+  "Church Organ",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "cinematic-kit-v3-v4": [
+  "Cinematic Classic",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "cinematic-vast-kit-v4": [
+  "Cinematic Vast",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "city-keys-v2-v4": [
+  "City Keys",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "clap-slap-v4": [
+  "Clap Slap",
+  "Percussion",
+  "VASynth"
+ ],
+ "clarinet-v3-v4": [
+  "Clarinet",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "classic-house-kit-v4": [
+  "Classic House",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "classic-rock-kit-v2-v4": [
+  "Classic Rock",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "classic-rock-organ-v4": [
+  "Classic Rock Organ",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "classic-synth-bass-v3-v4": [
+  "Classic Synth Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "clean-5th-sine-organ-v4": [
+  "Clean 5th Sine Organ",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "clean-break-kit-v4": [
+  "Clean Break",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "clean-guitar-v3-v4": [
+  "Clean Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "clean-guitar-hard-v3-v4": [
+  "Clean Guitar Hard",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "clean-guitar-muted-v2-v4": [
+  "Clean Guitar Muted",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "clean-guitar-soft-v3-v4": [
+  "Clean Guitar Soft",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "clean-power-chord-v2-v4": [
+  "Clean Power Chord",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "clicky-bit-v3-v4": [
+  "Clicky Bit",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "cloud-fluff-v3-v4": [
+  "Cloud Fluff",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "colossal-lead-v3-v4": [
+  "Colossal Lead",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "compton-kit-v2-v4": [
+  "Compton",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "country-kit": [
+  "Country",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "crunchy-acoustic-kit-v4": [
+  "Crunchy Acoustic",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "dafunky-crunch-v2-v4": [
+  "DaFunky Crunch",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "dance-lead-v2-v4": [
+  "Dance Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "dark-grand-v4": [
+  "Dark Grand",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "dark-hip-hop-kit": [
+  "Dark Hip Hop",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "dark-organ-v2-v4": [
+  "Dark Organ",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "daylight-guitar-v3-v4": [
+  "Daylight Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "deep-house-bass-v3-v4": [
+  "Deep House",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "deep-house-synth-v2-v4": [
+  "Deep House Synth",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "detuned-tapper-v4-v4": [
+  "Detuned Tapper",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "dirty-growl-v4": [
+  "Dirty Growl",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "dirty-legato-saw-v4": [
+  "Dirty Legato Saw",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "dirty-porto-5th-v2-v4": [
+  "Dirty Porto 5th",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "guitar-power-chord-v2-v4": [
+  "Dirty Power Chord",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "dirty-wub-v2-v4": [
+  "Dirty Wub",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "divebomb-v2-v4": [
+  "Divebomb",
+  "808s",
+  "VASynth"
+ ],
+ "djent-guitar-v2-v4": [
+  "Djent Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "dnb-kit-v2-v4": [
+  "DNB",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "double-bass-section-v2-v4": [
+  "Double Bass Section",
+  "Acoustic Bass",
+  "MIDISampleSynth"
+ ],
+ "dream-pad-v4": [
+  "Dream Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "dreamy-bells-v4": [
+  "Dreamy Bells",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "drive-kit-v4": [
+  "Drive",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "drive-bass-v4-v4": [
+  "Drive Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "dry-kit": [
+  "Dry",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "duality-pad-v4": [
+  "Duality Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "dub-bass-v3-v4": [
+  "Dub Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "dub-supersaw-v2-v4": [
+  "Dub Supersaw",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "dubstep-kit": [
+  "Dubstep",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "dubstep-lead-v3-v4": [
+  "Dubstep Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "dumpy-kit-v4": [
+  "Dumpy",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "dustbin-acid-v2-v4": [
+  "Dustbin Acid",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "edm-kit": [
+  "EDM",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "electric-bass-legato-v3-v4": [
+  "Electric Bass Legato",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "electric-bass-staccato-v4-v4": [
+  "Electric Bass Staccato",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "electric-piano-v2-v4": [
+  "Electric Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "electric-sitar-v4": [
+  "Electric Sitar",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "electro-pop-kit": [
+  "Electro Pop",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "electro-saw-bass-v2-v4": [
+  "Electro Saw Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "electro-splat-v4": [
+  "Electro Splat",
+  "Percussion",
+  "VASynth"
+ ],
+ "empire-kit-v2-v4": [
+  "Empire",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "evolve-bass-v3-v4": [
+  "Evolve Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "evolve-pad-v2-v4": [
+  "Evolve Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "exceedingly-nice-v2-v4": [
+  "Exceedingly Nice",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "eyelash-synth-v2-v4": [
+  "Eyelash Synth",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "fancy-bass-v2-v4": [
+  "Fancy Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "fanfare-organ-v3-v4": [
+  "Fanfare Organ",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "fat-n-dirty-v2-v4": [
+  "Fat 'n Dirty",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "fat-90s-kit-v4": [
+  "Fat 90's",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "felt-piano-v2-v4": [
+  "Felt Piano",
+  "Felt Piano",
+  "MIDISampleSynth"
+ ],
+ "female-ooh-v4": [
+  "Female Ooh",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "finesse-pad-v4": [
+  "Finesse",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "fizzy-interrupt-v4": [
+  "Fizzy Interrupt",
+  "808s",
+  "VASynth"
+ ],
+ "flare-kit-v4": [
+  "Flare",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "flugelhorn-v2-v4": [
+  "Flugelhorn",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "flute-v2-v4": [
+  "Flute",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "fm-gamelan-v2-v4": [
+  "FM Gamelan",
+  "Percussion",
+  "FMSynth"
+ ],
+ "fm-keys-v2-v4": [
+  "FM Keys",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "fm-lead-v2-v4": [
+  "FM Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "fm-mulch-bass-v2-v4": [
+  "FM Mulch",
+  "Synth Bass",
+  "FMSynth"
+ ],
+ "fm-pad-v2-v4": [
+  "FM Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "fm-quad-bass-v2-v4": [
+  "FM Quad",
+  "Synth Bass",
+  "FMSynth"
+ ],
+ "fm-string-v2-v4": [
+  "FM String",
+  "Synth Keyboard",
+  "FMSynth"
+ ],
+ "fm-tines-v2-v4": [
+  "FM Tines",
+  "Piano",
+  "FMSynth"
+ ],
+ "freestyle-kit": [
+  "Freestyle",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "french-horn-v2-v4": [
+  "French Horn",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "full-brass-v2-v4": [
+  "Full Brass",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "full-brass-staccato-v4": [
+  "Full Brass Staccato",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "full-strings-long-bows-v2-v4": [
+  "Full Strings Long Bows",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "full-strings-pizzicato-v3-v4": [
+  "Full Strings Pizzicato",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "full-strings-short-bows-v2-v4": [
+  "Full Strings Short Bows",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "full-strings-tremolo-v3-v4": [
+  "Full Strings Tremolo",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "funk-kit": [
+  "Funk",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "funk-guitar": [
+  "Funk Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "funky-tone-v4": [
+  "Funky Clav",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "funky-phat-lead-v2-v4": [
+  "Funky Phat Lead",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "funky-slap-v2-v4": [
+  "Funky Slap",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "fusion-kit": [
+  "Fusion",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "future-keys-v2-v4": [
+  "Future Keys",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "future-pop-stab-v2-v4": [
+  "Future Pop Stab",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "future-redux-bass-v3-v4": [
+  "Future Redux Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "future-trap-kit-v4": [
+  "Future Trap",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "gfunk-saw-v4": [
+  "G-Funk Saw",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "g-funk-sine-v4": [
+  "G-Funk Sine",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "general-midi-drums-hiphop-v3-v4": [
+  "General MIDI Drums",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "general-midi-drums-v2-v4": [
+  "General MIDI Percussion",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "glitch-kit": [
+  "Glitch",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "glitch-lead-v3-v4": [
+  "Glitch Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "glockenspiel-v2-v4": [
+  "Glockenspiel",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "grand-piano-v4-v4": [
+  "Grand Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "grime-bass-v4-v4": [
+  "Grime Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "gritty-kit-v4": [
+  "Gritty",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "groove-kit-v4": [
+  "Groove",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "growler-bass-v3-v4": [
+  "Growler Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "hadda-bass-v2-v4": [
+  "Hadda Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "halcyon-5th-v4": [
+  "Halcyon 5th",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "hammered-dulcimer-v4": [
+  "Hammered Dulcimer",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "hard-rock-kit": [
+  "Hard Rock",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "hardcore-square-unison-v4": [
+  "Hardcore Square Unison",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "hardstyle-kit-v4": [
+  "Hardstyle",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "harmonica-v4": [
+  "Harmonica",
+  "Wind Instrument",
+  "FMSynth"
+ ],
+ "harp-v2-v4": [
+  "Harp",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "studio-harpsichord-v3-v4": [
+  "Harpsichord",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "harris-wobble-v4": [
+  "Harris Wobble",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "heart-keys-v2-v4": [
+  "Heart Keys",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "heavy-lead-v3-v4": [
+  "Heavy Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "copterorchestra-v4": [
+  "Helicopter Orchestra",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "hip-hop-kit": [
+  "Hip Hop",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "honky-tonk-piano-v2-v4": [
+  "Honky Tonk Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "hot-pop-kit-v4": [
+  "HOT Pop",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "house-bass-v3-v4": [
+  "House Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "house-organ-v2-v4": [
+  "House Organ",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "hyper-fm-v4": [
+  "Hyper FM",
+  "Synth Keyboard",
+  "FMSynth"
+ ],
+ "hyper-pop-synth-v2-v4": [
+  "Hyper Pop Synth",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "hyperbrite-piano-v4": [
+  "Hyperbrite Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "idm-kit-v4": [
+  "IDM",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "indie-rock-kit": [
+  "Indie Rock",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "industrial-kit": [
+  "Industrial",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "james-alister-kit-v4": [
+  "James Alister",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "jazz-kit": [
+  "Jazz",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "jazz-bass-v2-v4": [
+  "Jazz Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "jazz-guitar-v2-v4": [
+  "Jazz Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "jersey-club-kit-v4": [
+  "Jersey Club",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "kalimba-v3-v4": [
+  "Kalimba",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "kantele-v2-v4": [
+  "Kantele",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "kaytran-pad-v4": [
+  "Kaytran Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "kick-bass-v4": [
+  "Kick Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "koto-v3-v4": [
+  "Koto",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "lately-bass-v3-v4": [
+  "Lately Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "latin-kit": [
+  "Latin",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "lcd-kit-v2-v4": [
+  "LCD",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "live-kit-v4": [
+  "Live",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "lo-fi-hop-kit-v2-v4": [
+  "Lofi Hop",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "lofi-mallets-v2-v4": [
+  "Lofi Mallets",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "lofi-piano-v2-v4": [
+  "Lofi Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "lofi-saw-v2-v4": [
+  "Lofi Saw",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "log-drum-v4": [
+  "Log Drum",
+  "Percussion",
+  "FMSynth"
+ ],
+ "lush-vocals-v2-v4": [
+  "Lush Vocals",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "major-portamento-v4": [
+  "Major Portamento",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "male-ooh-v4": [
+  "Male Ooh",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "mandolin-v4": [
+  "Mandolin",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "marimba-v2-v4": [
+  "Marimba",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "matt-kit-v4": [
+  "Matt",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "rhodes-v2-v4": [
+  "Mellow EP",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "melodica-v4": [
+  "Melodica",
+  "Wind Instrument",
+  "FMSynth"
+ ],
+ "metal-guitar-v4": [
+  "Metal Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "minor-portamento-v4": [
+  "Minor Portamento",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "modern-hip-hop-bass-v3-v4": [
+  "Modern Hip Hop Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "modern-metal-kit-v2-v4": [
+  "Modern Metal",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "moog-bass-v3-v4": [
+  "Mook Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "motorcity-kit-v4": [
+  "Motorcity",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "movie-pad-v2-v4": [
+  "Movie Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "nails-v2-v4": [
+  "Nails",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "natty-kit-v4": [
+  "Natty",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "neo-soul-kit-v4": [
+  "Neo Soul",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "neo-soul-pad-v3-v4": [
+  "Neo Soul Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "neptunian-kit-v4": [
+  "Neptunian",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "new-age-synth-v2-v4": [
+  "New Age Synth",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "new-breed-clav-v2-v4": [
+  "New Breed Clav",
+  "Synth Keyboard",
+  "FMSynth"
+ ],
+ "new-wave-kit": [
+  "New Wave",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "nifty-kit-v4": [
+  "Nifty",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "noir-chord-v4": [
+  "Noir Chord",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "plucked-lead-v2-v4": [
+  "Nova Pluck",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "nu-disco-bass-v3-v4": [
+  "Nu Disco Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "nu-house-kit": [
+  "Nu House",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "nylon-guitar-v2-v4": [
+  "Nylon Guitar",
+  "Acoustic Guitar",
+  "MIDISampleSynth"
+ ],
+ "oboe-v3-v4": [
+  "Oboe",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "ocean-pad-v4": [
+  "Ocean Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "ol-dusty-v2-v4": [
+  "Ol' Dusty",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "otamatone-v4": [
+  "Otama",
+  "Voice",
+  "VASynth"
+ ],
+ "overdriven-guitar-v2-v4": [
+  "Overdriven Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "overdriven-power-chord-v2-v4": [
+  "Overdriven Power Chord",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "pan-flute-v4-v4": [
+  "Pan Flute",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "pant-flapper-v2-v4": [
+  "Pant Flapper",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "paper-v2-v4": [
+  "Paper",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "party-bass-v2-v4": [
+  "Party Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "percussion-plonk-v4": [
+  "Percussion Plonk",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "phonk-bell-v2-v4": [
+  "Phonk Bell Classic",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "phonk-bell-dirty-v4": [
+  "Phonk Bell Dirty",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "pike-v4": [
+  "Pike",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "pillow-kit-v4": [
+  "Pillow",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "plucked-vaporbass-v2-v4": [
+  "Plucked Vaporbass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "pop-rock-kit": [
+  "Pop Rock",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "porto-reese-bass-v4": [
+  "Porto Reese",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "post-punk-kit-v4": [
+  "Post Punk",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "prince-kit": [
+  "Prince",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "lo-fi-kit-v2-v4": [
+  "Psychedelic",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "pumped-up-bass-v2-v4": [
+  "Pumped Up Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "pumping-anthem-v4": [
+  "Pumping Anthem",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "punchy-kit-v4": [
+  "Punchy",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "punchy-jazz-bass-v3-v4": [
+  "Punchy Jazz Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "puppet-pad-v2-v4": [
+  "Puppet",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "rnb-kit-v4": [
+  "R&B",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "raw-kit-v4": [
+  "Raw",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "reggae-kit": [
+  "Reggae",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "retro-bass-v4": [
+  "Retro Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "retro-juno-pad-v2-v4": [
+  "Retro Juno Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "g-funk-lead-v4-v4": [
+  "Retro Lead",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "retro-pick-bass-v2-v4": [
+  "Retro Pick Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "retro-synth-brass-v2-v4": [
+  "Retro Synth Brass",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "rhythm-partner-v4": [
+  "Rhythm Partner",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "ripped-cabinet-v2-v4": [
+  "Ripped Cabinet",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "rock-kit-v2-v4": [
+  "Rock",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "rock-organ-v2-v4": [
+  "Rock Organ",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "rumble-bass-v4-v4": [
+  "Rumble Bass",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "sawsine-v2-v4": [
+  "SawSine",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "harpsichord-v2-v4": [
+  "Sawtooth Harp",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "seamless-pad-v4": [
+  "Seamless Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "sfx-pad": [
+  "SFX",
+  "Sound Effect",
+  "MIDISampleSynth"
+ ],
+ "shadow-bells-v5-v4": [
+  "Shadow Bells",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "shadow-soft-v4": [
+  "Shadow Soft",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "simple-organ-v4": [
+  "Simple Organ",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "sine-bass-v5-v4": [
+  "Sine Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "sinister-trap-v2-v4": [
+  "Sinister Trap",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "sitar-v3-v4": [
+  "Sitar",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "slap-bass-v2-v4": [
+  "Slap Bass",
+  "Electric Bass",
+  "MIDISampleSynth"
+ ],
+ "smooth-brass-pad-v2-v4": [
+  "Smooth Brass Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "smooth-fuzzy-pad-v2-v4": [
+  "Smooth Fuzzy Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "smooth-reese-bass-v2-v4": [
+  "Smooth Reese",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "soft-bells-v4": [
+  "Soft Bells",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "soft-pad-v4": [
+  "Soft Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "soft-sine-bass-v4": [
+  "Soft Sine Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "solid-bass-v2-v4": [
+  "Solid Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "solo-female-ahh-v4-v4": [
+  "Solo Female Ahh",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "solo-violin-v3-v4": [
+  "Solo Violin",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "soul-kit-v4": [
+  "Soul",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "space-bot-v2-v4": [
+  "Space Bot",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "space-wobble-v2-v4": [
+  "Space Wobble",
+  "808s",
+  "VASynth"
+ ],
+ "sparkle-keys-v2-v4": [
+  "Sparkle Keys",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "square-sub-bass-v3-v4": [
+  "Square Sub Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "steel-drum-v2-v4": [
+  "Steel Drum",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "steve-jackson-kit-v4": [
+  "Steve Jackson",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "stratosphere-pad-v3-v4": [
+  "Stratosphere Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "string-orchestra-v2-v4": [
+  "String Orchestra",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "string-orchestra-pizz-v2-v4": [
+  "String Orchestra Pizz",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "string-orchestra-stacc-v2-v4": [
+  "String Orchestra Stacc",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "string-pad-v2-v4": [
+  "String Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "studio-grand-v2-v4": [
+  "Studio Grand",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "sub-rattle-v4": [
+  "Sub Rattle",
+  "808s",
+  "VASynth"
+ ],
+ "sub-shaker-v2-v4": [
+  "Sub Shaker",
+  "808s",
+  "VASynth"
+ ],
+ "sub-texture-v2-v4": [
+  "Sub Texture",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "subtle-rattle-v2-v4": [
+  "Subtle Rattle",
+  "808s",
+  "MIDISampleSynth"
+ ],
+ "suling-flute-v4": [
+  "Suling Flute",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "sun-pad-v4": [
+  "Sun Pad",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "sunset-brass-v4": [
+  "Sunset Brass",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "super-saw-v3-v4": [
+  "Super Saw",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "swell-pad-v2-v4": [
+  "Swell Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "synth-kit": [
+  "Synth",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "synth-organ-v3-v4": [
+  "Synth Organ",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "synth-strings-v2-v4": [
+  "Synth Strings",
+  "Synth Keyboard",
+  "MIDISampleSynth"
+ ],
+ "tabla-v4": [
+  "Tabla",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "taiko-v4": [
+  "Taiko",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "tape-sawtooth-v2-v4": [
+  "Tape Saw",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "techno-brute-kit-v2-v4": [
+  "Techno Brute",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "techno-throwback-kit": [
+  "Techno Throwback",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "tenor-saxophone-v3-v4": [
+  "Tenor Saxophone",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "textures-kit-v2-v4": [
+  "Textures",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "thick-air-pad-v2-v4": [
+  "Thick Air Pad",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "thick-dust-v2-v4": [
+  "Thick Dust",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "thriller-bass-v4-v4": [
+  "Thriller Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "thump-kit-v4": [
+  "Thump",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "timpani-v3-v4": [
+  "Timpani",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "tokyo-sunset-v4": [
+  "Tokyo Sunset",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "trance-pluck-v4": [
+  "Trance Pluck",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "trap-kit": [
+  "Trap",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "trash-kit-v4": [
+  "Trash",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "trombone-v2-v4": [
+  "Trombone Concert Hall",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trombone-hard-v4-v4": [
+  "Trombone Hard",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trombone-soft-v4-v4": [
+  "Trombone Soft",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trombone-staccato-v4": [
+  "Trombone Staccato",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "tropical-house-bass-v3-v4": [
+  "Tropical House Bass",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "trumpet-clean-v3-v4": [
+  "Trumpet",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trumpet-v2-v4": [
+  "Trumpet Concert Hall",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trumpet-cup-mute-v4": [
+  "Trumpet Cup Mute",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trumpet-harmon-mute-v4": [
+  "Trumpet Harmon Mute",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trumpet-staccato-v4": [
+  "Trumpet Staccato",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "trumpet-straight-mute-v4": [
+  "Trumpet Straight Mute",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "tuba-v3-v4": [
+  "Tuba",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "tuba-legato-v4": [
+  "Tuba Legato",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "tuba-staccato-v2-v4": [
+  "Tuba Staccato",
+  "Brass Instrument",
+  "MIDISampleSynth"
+ ],
+ "tubular-bells-v2-v4": [
+  "Tubular Bells",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "twang-guitar-v3-v4": [
+  "Twang Guitar",
+  "Electric Guitar",
+  "MIDISampleSynth"
+ ],
+ "two-saw-detune-v4": [
+  "Two Saw Detune",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "uber-lead-v3-v4": [
+  "Uber Lead",
+  "Synth Lead",
+  "MIDISampleSynth"
+ ],
+ "lil-ukelele-v3-v4": [
+  "Ukulele",
+  "Acoustic Guitar",
+  "MIDISampleSynth"
+ ],
+ "ultra-808-v4": [
+  "Ultraphat 808",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "upright-piano-v2-v4": [
+  "Upright Piano",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "vapor-lead-v4": [
+  "Vapor Lead",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "vibraphone-v3-v4": [
+  "Vibraphone",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "vintagefour-v3-v4": [
+  "Vintage Four",
+  "Synth Lead",
+  "VASynth"
+ ],
+ "vintage-hip-hop-kit-v2-v4": [
+  "Vintage Hip Hop",
+  "Drum Pads",
+  "MIDISampleSynth"
+ ],
+ "vintage-pad-v2-v4": [
+  "Vintage Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "vintage-pop-stabs-v3-v4": [
+  "Vintage Pop Stabs",
+  "Synth Bass",
+  "MIDISampleSynth"
+ ],
+ "vintage-ribbon-kit-v4": [
+  "Vintage Ribbon",
+  "Drum Kit",
+  "MIDISampleSynth"
+ ],
+ "vintage-swell-bass-v2-v4": [
+  "Vintage Swell Bass",
+  "Synth Bass",
+  "VASynth"
+ ],
+ "viola-section-v2-v4": [
+  "Viola Section",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "viola-solo-pizzicato-v2-v4": [
+  "Viola Solo Pizzicato",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "viola-solo-tremolo-v2-v4": [
+  "Viola Solo Tremolo",
+  "String instrument",
+  "MIDISampleSynth"
+ ],
+ "violas-long-bows-v3-v4": [
+  "Violas Long Bows",
+  "String instrument",
+  "MIDISampleSynth"
+ ],
+ "violas-short-bows-v2-v4": [
+  "Violas Short Bows",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "violas-tremolo-v2-v4": [
+  "Violas Tremolo",
+  "String instrument",
+  "MIDISampleSynth"
+ ],
+ "violin-section-v2-v4": [
+  "Violin Section",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "violin-solo-pizzicato-v2-v4": [
+  "Violin Solo Pizzicato",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "violin-solo-tremolo-v2-v4": [
+  "Violin Solo Tremolo",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "violins-pizzicato-v2-v4": [
+  "Violins Pizzicato",
+  "String Instrument",
+  "MIDISampleSynth"
+ ],
+ "virtual-vox-v4": [
+  "Virtual Vox",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "vista-synth-v4": [
+  "Vista Synth",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "wah-rnb-pad-v4": [
+  "Wah RnB",
+  "Synth Pad",
+  "VASynth"
+ ],
+ "wailer-synth-v2-v4": [
+  "Wailer Synth",
+  "Voice",
+  "MIDISampleSynth"
+ ],
+ "warm-pad-v2-v4": [
+  "Warm Pad",
+  "Synth Pad",
+  "MIDISampleSynth"
+ ],
+ "welcome-pad-v2-v4": [
+  "Welcome Pad",
+  "Synth Keyboard",
+  "VASynth"
+ ],
+ "wurlitzer-v2-v4": [
+  "Whirly",
+  "Piano",
+  "MIDISampleSynth"
+ ],
+ "whistle-v3-v4": [
+  "Whistle",
+  "Wind Instrument",
+  "MIDISampleSynth"
+ ],
+ "xylophone-v2-v4": [
+  "Xylophone",
+  "Percussion",
+  "MIDISampleSynth"
+ ],
+ "zoom-r2d2-v4": [
+  "Zoom R2D2",
+  "Synth Lead",
+  "VASynth"
+ ]
+}

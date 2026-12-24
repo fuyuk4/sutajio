@@ -1,0 +1,6 @@
+<div class="midi-editor-note" ng-class="{ 'is-selected': isSelected(), loop: note.inLoop }" ng-attr-style="{{
+      '--midi-note-velocity: ' + getNote().velocity + ';' +
+      'bottom: ' + getNotePositionY(getNote().midiNote) + ';' +
+      'left: ' + getNote().time * midiEditorState.scalePx + 'px;' +
+      'width: ' + getNote().duration * midiEditorState.scalePx + 'px;'
+    }}"> <div class="midi-editor-note-velocity"></div> <span ng-if="(getNote().duration * midiEditorState.scalePx) > 25 && midiEditorState.isPianoRoll && getViewMode()" class="midi-editor-note-name tabular-nums"> {{ getNoteName(getNote().midiNote) }} </span> <div ng-if-start="!note.inLoop" midi-editor-note-left></div> <div midi-editor-note-move></div> <div midi-editor-note-right></div> <midi-editor-note-context-menu ng-if-end></midi-editor-note-context-menu> </div> 

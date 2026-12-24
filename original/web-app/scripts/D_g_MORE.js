@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";import{$r as t,Ur as n,di as r}from"./DSsUTr0G.js";import{Jv as i,qv as a}from"./D-8g4gUT.js";function o(e,t){return r(),n(`hr`,c)}var s,c,l;function u(){return(u=e((()=>{t(),i(),s={},c={class:`ds-dropdown-menu-separator`},l=a(s,[[`render`,o]])})))()}export{u as n,l as t};
+//# sourceMappingURL=D_g_MORE.js.map

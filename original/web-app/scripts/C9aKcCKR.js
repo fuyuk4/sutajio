@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";import{Oo as t,ko as n}from"./Box-cV9N.js";var r;function i(){return(i=e((()=>{n(),r=t(24,24,`<path fill="currentColor" d="M11 0v8.5h2V0z"/><path fill="currentColor" fill-rule="evenodd" d="M1 11v9a3 3 0 0 0 3 3h16a3 3 0 0 0 3-3v-9zm2 9v-7h5v4h2v-4h4v4h2v-4h5v7a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1" clip-rule="evenodd"/><path fill="currentColor" d="M17 8.5V3h2v5.5zM5 3v5.5h2V3z"/>`,3)})))()}i();export{r as default};
+//# sourceMappingURL=C9aKcCKR.js.map

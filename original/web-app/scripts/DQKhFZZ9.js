@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";function t(e){return`(min-width: ${r[e]}px)`}function n(e){return`(max-width: ${r[e]-1/16}px)`}var r;function i(){return(i=e((()=>{r={xsmall:0,small:568,medium:768,large:1024,xlarge:1280,xxlarge:1366}})))()}export{n,t as r,i as t};
+//# sourceMappingURL=DQKhFZZ9.js.map

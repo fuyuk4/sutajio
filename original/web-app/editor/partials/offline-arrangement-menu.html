@@ -1,0 +1,12 @@
+<div class="dropdown dropdown-menu mix-editor-context-menu offline-arrangement-menu">
+  <ul>
+    <li class="dropdown-menu-link" ng-click="displayAddTrack()"><span>Add Track</span></li>
+    <li class="dropdown-menu-link" ng-click="addTrack({}, 'voice', 'Voice/Audio')"><span>Voice/Audio</span></li>
+    <li class="dropdown-menu-link" ng-click="addTrack({}, 'piano', 'Instrument')"><span>Instrument</span></li>
+    <li class="dropdown-menu-link" ng-click="addTrack({}, 'drum-machine', 'Drum Machine')"><span>Drum Machine</span></li>
+    <li class="divider"></li>
+    <li class="dropdown-menu-link" ng-click="$root.offline.importMedia()"><span>Import Audio/MIDI</span></li>
+    <li class="divider"></li>
+    <li class="dropdown-menu-link" ng-class="{checked: state.isSnapping}" ng-click="toggleSnap()"><span>Snap to Grid</span></li>
+  </ul>
+</div>

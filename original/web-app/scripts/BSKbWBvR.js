@@ -1,0 +1,2 @@
+import{n as e,r as t}from"./Dxh6kD9_.js";import{Oo as n,ko as r}from"./Box-cV9N.js";var i=t({default:()=>a}),a;function o(){return(o=e((()=>{r(),a=n(24,24,`<path fill="currentColor" d="M22 8H6.41l4.3-4.3-1.42-1.4L1.6 10H22zM2 16h15.59l-4.3 4.3 1.42 1.4 7.7-7.7H2z"/>`,1)})))()}export{i as n,o as r,a as t};
+//# sourceMappingURL=BSKbWBvR.js.map

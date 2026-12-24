@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";import{Oo as t,ko as n}from"./Box-cV9N.js";var r;function i(){return(i=e((()=>{n(),r=t(24,24,`<path fill="currentColor" d="M18 5h4V3h-4zM2 10h4V8H2zm12 0h-4V8h4zm4 0h4V8h-4zm-4-5H2V3h12zM2 13v2h8v-2zm14 4h-4v2h4v4h2v-4h4v-2h-4v-4h-2z"/>`,1)})))()}i();export{r as default};
+//# sourceMappingURL=CWLoqUB-.js.map

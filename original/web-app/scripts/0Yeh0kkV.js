@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";import{$r as t,Ur as n,Yr as r,di as i,mi as a}from"./DSsUTr0G.js";var o,s;function c(){return(c=e((()=>{t(),o=[`id`],s=r({__name:`DropdownMenuSectionTitle`,props:{id:{type:String,required:!0}},setup(e){let t=e;return(e,r)=>(i(),n(`div`,{id:t.id,role:`presentation`,class:`ds-dropdown-menu-section-title`},[a(e.$slots,`default`)],8,o))}})})))()}var l;function u(){return(u=e((()=>{c(),l=s})))()}export{u as n,l as t};
+//# sourceMappingURL=0Yeh0kkV.js.map

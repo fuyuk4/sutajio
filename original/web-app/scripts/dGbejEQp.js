@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";import{J as t,g as n,h as r,q as i}from"./-8rMuppf.js";function a(e,t,n){let r=0x811c9dc5;for(let n=0;n<t;n++)r^=e[n].uid,r=Math.imul(r,16777619),r>>>=0;return s[r]||o(e,t,r,n)}function o(e,t,n,a){let o={},c=0;for(let n=0;n<a;n++){let r=n<t?e[n]:i.EMPTY.source;o[c++]=r.source,o[c++]=r.style}let l=new r(o);return s[n]=l,l}var s;function c(){return(c=e((()=>{n(),t(),s={}})))()}export{c as n,a as t};
+//# sourceMappingURL=dGbejEQp.js.map

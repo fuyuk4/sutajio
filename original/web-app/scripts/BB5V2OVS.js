@@ -1,0 +1,2 @@
+import{n as e,r as t}from"./Dxh6kD9_.js";import{$i as n,$r as r,Kr as i,Vr as a,Yi as o,Yr as s,di as c,ki as l}from"./DSsUTr0G.js";import{Tb as u,wb as d}from"./D-8g4gUT.js";var f;function p(){return(p=e((()=>{r(),o(),u(),f=s({__name:`BadgeAi`,setup(e){return(e,t)=>(c(),a(d,{size:`compact`,color:`blue`},{default:l(()=>[i(n(`AI`),1)]),_:1}))}})})))()}var m=t({default:()=>h}),h;function g(){return(g=e((()=>{p(),h=f})))()}export{m as n,g as r,h as t};
+//# sourceMappingURL=BB5V2OVS.js.map

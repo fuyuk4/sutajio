@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#181825">
+  <title>sutajio</title>
+  <link rel="icon" type="image/svg+xml" href="/sutajio.svg">
+  <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="studio.css">
+  <script type="module" src="studio.js"></script>
+</head>
+<body>
+  <header class="studio-header">
+  <div class="top">
+    <div class="menu-wrap">
+      <button id="menu" title="Project menu" aria-expanded="false" aria-controls="project-menu"><i data-icon="menu"></i><img src="/sutajio.svg" width="24" height="24" alt=""><span class="wordmark">sutajio</span></button>
+      <div id="project-menu" class="popup" hidden>
+        <button id="new-project">New project</button>
+        <button id="open-project">Open project ZIP…</button>
+        <button id="import-files">Import audio / MIDI…</button>
+      </div>
+    </div>
+    <input id="project-name" aria-label="Project name" maxlength="80">
+    <div class="actions">
+      <span id="save-state" role="status">Opening…</span>
+      <button id="save-project" title="Download editable project ZIP"><i data-icon="save"></i>Save</button>
+      <button id="export-mix" class="primary" title="Export WAV"><i data-icon="export"></i>Export</button>
+    </div>
+  </div>
+  <div class="transport">
+    <div class="left-controls">
+      <div class="button-group">
+        <button id="undo" title="Undo (Ctrl+Z)" aria-label="Undo"><i data-icon="undo"></i></button>
+        <button id="redo" title="Redo (Ctrl+Shift+Z)" aria-label="Redo"><i data-icon="redo"></i></button>
+      </div>
+      <button id="typing" title="Musical typing" aria-label="Musical typing"><i data-icon="keys"></i></button>
+      <div class="button-group tempo-group">
+        <button id="click" title="Metronome" aria-label="Metronome" aria-pressed="false"><i data-icon="click"></i></button>
+        <label class="tempo"><input id="tempo" type="number" min="40" max="260" aria-label="Tempo">bpm</label>
+        <span class="meter">4/4</span>
+      </div>
+      <select id="key" aria-label="Project key" title="Project key"></select>
+    </div>
+    <div class="button-group playback">
+      <button id="play" title="Play / pause (Space)" aria-label="Play" aria-pressed="false"></button>
+      <button id="rewind" title="Return to start" aria-label="Return to start"></button>
+      <button id="record" title="Record microphone" aria-label="Record microphone" aria-pressed="false"></button>
+      <button id="loop" title="Cycle" aria-label="Cycle" aria-pressed="false"><i data-icon="loop"></i></button>
+      <button id="display" title="Switch between time and bars"><output id="time" aria-label="Playhead position"></output></button>
+    </div>
+    <div class="right-controls">
+      <button id="speaker" title="Mute monitor" aria-label="Mute monitor" aria-pressed="false"><i data-icon="speaker"></i></button>
+      <input id="monitor" type="range" min="0" max="1" step=".01" value="1" aria-label="Monitor volume">
+      <button id="lyrics" title="Lyrics / Notes" aria-label="Lyrics / Notes" aria-expanded="false"><i data-icon="lyrics"></i></button>
+    </div>
+  </div>
+  </header>
+  <main class="folded">
+    <section class="arrangement" aria-label="Arrangement">
+      <div class="track-actions">
+        <button id="add-track" aria-expanded="false" aria-controls="track-menu">＋ Add Track</button>
+        <button id="auto" title="Automation" aria-label="Automation"><i data-icon="auto"></i></button>
+        <div id="track-menu" class="popup" hidden>
+          <button id="add-audio"><i data-icon="mic"></i>Voice / Audio</button>
+          <button id="add-midi"><i data-icon="keys"></i>Instrument</button>
+          <button id="import-track"><i data-icon="import"></i>Import Audio / MIDI</button>
+        </div>
+      </div>
+      <div class="ruler-tools">
+        <select id="grid-size" aria-label="Grid subdivision" title="Grid subdivision"></select>
+        <button id="snap" title="Snap to grid" aria-label="Snap to grid" aria-pressed="true"><i data-icon="magnet"></i></button>
+        <button id="zoom-out" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+        <button id="zoom-in" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+      </div>
+      <div id="timeline" class="timeline" tabindex="0" aria-label="Tracks and timeline"><div id="grid"></div></div>
+    </section>
+    <aside id="sidebar" hidden><strong>Lyrics / Notes</strong><button id="close-notes" aria-label="Close notes">×</button><textarea id="lyrics-text" aria-label="Lyrics and project notes" placeholder="Write your lyrics or notes here"></textarea></aside>
+    <div id="editor-size" role="separator" aria-label="Editor height" aria-orientation="horizontal" aria-valuemin="175" aria-valuemax="560" aria-valuenow="280" tabindex="0"></div>
+    <section class="lower" aria-label="Editor">
+      <div class="section-bar inspector-bar">
+        <div class="tabs" role="tablist" aria-label="Editor view">
+          <button type="button" role="tab" data-tab="effects" aria-selected="true"><b>Fx</b> Effects</button>
+          <button type="button" role="tab" data-tab="notes" aria-selected="false">Editor</button>
+          <button type="button" role="tab" data-tab="automation" aria-selected="false">Automation</button>
+        </div>
+        <span id="selection"></span>
+        <button id="fold" aria-label="Toggle editor" aria-expanded="false"><i data-icon="up"></i></button>
+      </div>
+      <div id="inspector"></div>
+    </section>
+  </main>
+  <div id="message" role="status"></div>
+  <input id="media-picker" type="file" accept="audio/*,.mid,.midi,.wav,.m4a,.mp3,.flac,.ogg,.aac,.aiff" multiple hidden>
+  <input id="zip-picker" type="file" accept=".zip,application/zip" hidden>
+</body>
+</html>

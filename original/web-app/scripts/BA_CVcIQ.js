@@ -1,0 +1,2 @@
+import{n as e}from"./Dxh6kD9_.js";import{Oo as t,ko as n}from"./Box-cV9N.js";var r;function i(){return(i=e((()=>{n(),r=t(24,24,`<path fill="currentColor" fill-rule="evenodd" d="M1.39 2.04 9.47 21.8l3.39-6.96 6.54 6.6 1.3-1.3-6.52-6.59 6.8-3.25zM9.6 17.3 4.78 5.48l11.7 4.93-4.3 2.05a1 1 0 0 0-.42.43z" clip-rule="evenodd"/>`,1)})))()}i();export{r as default};
+//# sourceMappingURL=BA_CVcIQ.js.map

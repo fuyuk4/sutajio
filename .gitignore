@@ -1,0 +1,24 @@
+# Browser captures, local credentials and personal exports
+*.har
+*.har.*
+.env
+.env.*
+*.pem
+*.key
+*.fx.json
+*.zip
+!engine/banks/*.zip
+*.mid
+*.midi
+*.mp4
+*.wav
+!original/metronome/*.wav
+
+# Local tooling
+node_modules/
+coverage/
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,2 @@
+import{n as e,r as t}from"./Dxh6kD9_.js";import{Oo as n,ko as r}from"./Box-cV9N.js";var i=t({default:()=>a}),a;function o(){return(o=e((()=>{r(),a=n(8,8,(e,t)=>[e(`g`,{fill:`currentColor`,"clip-path":`url(#${t}-a)`},[e(`path`,{d:`M6.3 7.2H1.68v-.8H6.3zM5.18 2.63l2.15-.76-.88 3.5-.08.3H1.63l-.07-.3-.89-3.5 2.15.76.83-1.47L4 .55z`})]),e(`defs`,[e(`clipPath`,{id:`${t}-a`},[e(`path`,{fill:`#fff`,d:`M0 0h8v8H0z`})])])])})))()}export{i as n,o as r,a as t};
+//# sourceMappingURL=BEOSL_5q.js.map
