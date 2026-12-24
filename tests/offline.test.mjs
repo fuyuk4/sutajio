@@ -3,7 +3,20 @@ import assert from 'node:assert/strict'
 import { readFile, readdir, stat } from 'node:fs/promises'
 import { compareAudio } from '../original/reference-match.js'
 import { installTempo } from '../original/tempo.js'
+import { assetMapper } from '../scripts/build-pages.mjs'
 import { cleanPreset, favorites, importPresets, presetFile, toggleStar } from '../original/presets.js'
+
+test('Pages remaps site assets, preserving relative imports and virtual API routes', () => {
+  const files = ['web-app/editor/view.html','project.js','engine/banks/piano.zip','fonts/Inter.woff2']
+  const map = assetMapper(files, '/sutajio/')
+  assert.equal(map("import '/project.js'"),"import '/sutajio/project.js'")
+  assert.equal(map('url(/fonts/Inter.woff2)'), 'url(/sutajio/fonts/Inter.woff2)')
+  assert.equal(map('"/engine/banks/piano.zip"'), '"/sutajio/engine/banks/piano.zip"')
+  assert.equal(map('`/web-app/editor/view.html`'), '`/sutajio/web-app/editor/view.html`')
+  for (const input of ["'./web-app/scripts/editor.js'", '"/api/v4.3/soundbanks"', '"/tmp/song.wav"',
+    'https://example.org/web-app/icon.svg','"/sutajio/project.js"']) assert.equal(map(input),input)
+  assert.equal(assetMapper(files,'/')("'/project.js'"),"'/project.js'")
+})
 
 test('tempo editing selects the whole value and commits only valid numbers', () => {
   const input = new EventTarget()

@@ -187,6 +187,16 @@ html[data-theme="dark"], body.state-mixeditor {
   scrollbar-color: var(--surface2) var(--mantle);
 }
 body > main, main > .mix-editor { height: 100dvh; min-width: 768px }
+#studio-loading {
+  position:fixed; inset:0; background:var(--mantle); z-index:100;
+  display:grid; justify-items:center; align-content:center; gap:16px;
+  color:var(--text); font-size:16px; font-weight:550; text-align:center;
+}
+#studio-loading span {max-width:min(90vw, 360px); line-height:1.5}
+#studio-loading button {
+  border:0; border-radius:24px; padding:10px 18px;
+  background:var(--mauve); color:var(--crust); cursor:pointer;
+}
 body.state-mixeditor :is(input, button, select, option, textarea, [contenteditable], kbd, code, pre, dialog, .screen-record-bar-host),
 body.state-mixeditor :is(input, textarea)::placeholder {
   font-family: var(--studio-font);

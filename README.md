@@ -2,11 +2,17 @@
 
 **An offline music studio for your browser.** Record a take, arrange audio and MIDI, build an effects chain and export a finished mix. The instruments, effects and audio engine run locally, with a Catppuccin Mocha interface and Inter typography.
 
-[Getting started](#getting-started) · [Saving and exporting](#saving-and-exporting) · [Full user guide](docs/guide.md)
+**[Open sutajio in your browser](https://fuyuk4.github.io/sutajio/)** · [Run locally](#run-locally) · [Saving and exporting](#saving-and-exporting) · [Full user guide](docs/guide.md)
 
 ![The sutajio editor showing a four-track arrangement and the piano roll for Night Keys](docs/editor.png)
 
 ## Getting started
+
+Open **[sutajio on GitHub Pages](https://fuyuk4.github.io/sutajio/)** in desktop Chrome. No installation, Node.js or account is required. Keep an internet connection available for the editor and sounds it loads on demand. Your recordings and edits stay in your browser.
+
+**Moving between the hosted and local versions?** Each address has a separate project library. Click **Save** at the old address to download your project, then **Open ZIP** at the new address.
+
+## Run locally
 
 You'll need [Node.js](https://nodejs.org/) with npm and a current desktop version of Chrome. The repository includes the soundbanks and previews, so allow about 255 MiB for the extracted files. Once you have the files, you can disconnect from the internet.
 
@@ -59,6 +65,7 @@ To move a song from BandLab, export its stems and MIDI, then import those files 
 
 ## Development
 
+- GitHub Actions tests and publishes the current editor on pushes to `main`. Use `npm run build:pages` to create the static files in `_site/`. The default site path is `/sutajio/`. Set `PAGES_URL` to the full site URL to build for a different path.
 - `npm test` checks the local catalogs, instrument and interface assets, tempo editing, favorites, preset files and reference matching.
 - `npm run legacy` starts the [earlier editor](http://127.0.0.1:4173/) for older Mocha projects. Its project format and storage are separate.
 - The [user guide](docs/guide.md) covers keyboard controls, recording, project history, file formats and implementation details.

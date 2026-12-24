@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "start": "node original-server.mjs",
+    "build:pages": "node scripts/build-pages.mjs",
     "test": "node --test tests/offline.test.mjs",
     "legacy": "node server.mjs"
   }

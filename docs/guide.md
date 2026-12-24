@@ -1,5 +1,9 @@
 # sutajio user guide
 
+**[Open the hosted editor](https://fuyuk4.github.io/sutajio/)** in desktop Chrome without installing anything. The hosted editor fetches assets as needed. Projects stay in that browser and are separate from the local version. Use **Save** and **Open ZIP** to move a song between them.
+
+## Local setup for offline use
+
 Run `npm start` with Node.js, then open [sutajio](http://127.0.0.1:4174/) in current desktop Chrome. Keep the local server running while you work. There is no install step. The server binds to the loopback interface. The browser needs WebAssembly SIMD, AudioWorklet and AAC decoding. Recording requires microphone permission.
 
 ## Working offline

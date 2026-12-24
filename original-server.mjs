@@ -1,6 +1,7 @@
 import { createServer } from 'node:http'
 import { readFile } from 'node:fs/promises'
 import { extname } from 'node:path'
+import { sitePolicy } from './scripts/site-policy.mjs'
 
 const mime = {
   '.js':'text/javascript', '.html':'text/html', '.css':'text/css',
@@ -8,12 +9,7 @@ const mime = {
   '.wav':'audio/wav', '.m4a':'audio/mp4', '.json':'application/json',
   '.zip':'application/zip', '.wasm':'application/wasm',
 }
-const policy = [
-  "default-src 'self'", "connect-src 'self' blob: data:", "img-src 'self' blob: data:",
-  "worker-src 'self' blob:", "script-src 'self' 'wasm-unsafe-eval'",
-  "style-src 'self' 'unsafe-inline'", "media-src 'self' blob: data:", "object-src 'none'",
-  "base-uri 'none'", "form-action 'none'", "frame-src 'none'", "frame-ancestors 'none'",
-].join('; ')
+const policy = sitePolicy + "; frame-ancestors 'none'"
 const port = Number(process.env.MOCHA_PORT || 4174)
 createServer(async (req,res) => {
   try {

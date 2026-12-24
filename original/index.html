@@ -8,5 +8,12 @@
 <link rel="stylesheet" href="/mocha.css">
 <link rel="stylesheet" href="/library.css">
 <link rel="stylesheet" href="/tour.css">
-<script type="module" src="/offline.js"></script>
-</head><body class="is-dark state-mixeditor" data-theme="dark"><div class="title-bar" hidden></div><main><mix-editor ng-if="studioReady"></mix-editor></main><div class="modal-stack"></div><modal-group></modal-group><input type="file" id="open-file" accept=".zip" hidden><output id="status" hidden></output></body></html>
+<link rel="modulepreload" href="/offline.js">
+<script type="module" src="/boot.js"></script>
+</head><body class="is-dark state-mixeditor" data-theme="dark">
+<div id="studio-loading" role="status">
+  <img src="/sutajio.svg" width="42" height="42" alt="">
+  <span>Opening sutajio…</span>
+  <button type="button" hidden>Try again</button>
+</div>
+<div class="title-bar" hidden></div><main><mix-editor ng-if="studioReady"></mix-editor></main><div class="modal-stack"></div><modal-group></modal-group><input type="file" id="open-file" accept=".zip" hidden><output id="status" hidden></output></body></html>
